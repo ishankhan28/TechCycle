@@ -1,0 +1,5 @@
+package com.techcycle.entities;
+
+public class Product {
+
+}
