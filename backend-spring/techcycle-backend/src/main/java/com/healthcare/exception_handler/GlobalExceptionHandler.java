@@ -1,4 +1,4 @@
-package com.healthcare.exception_handler;
+package com.techcycle.exception_handler;
 
 import java.util.List;
 import java.util.Map;
@@ -12,10 +12,10 @@ import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
-import com.healthcare.custom_exceptions.AppointmentException;
-import com.healthcare.custom_exceptions.InvalidInputException;
-import com.healthcare.custom_exceptions.ResourceNotFoundException;
-import com.healthcare.dtos.ApiResponse;
+
+import com.techcycle.custom_exceptions.InvalidInputException;
+import com.techcycle.custom_exceptions.ResourceNotFoundException;
+import com.techcycle.dtos.ApiResponse;
 
 /*
  * @RestControllerAdvice = @ControllerAdvice + @ResponseBody
@@ -34,13 +34,7 @@ public class GlobalExceptionHandler {
 				.body(new ApiResponse("Failed", e.getMessage()));
 	}
 	
-	// exception handling method -AppointmentException
-		@ExceptionHandler(AppointmentException.class)
-		public ResponseEntity<?> handleAppointmentException(AppointmentException e) {
-			System.out.println("in handle app exc ");
-			return ResponseEntity.status(HttpStatus.CONFLICT)// SC 409
-					.body(new ApiResponse("Failed", e.getMessage()));
-		}
+	
 		// exception handling method -InvalidInputException
 				@ExceptionHandler(InvalidInputException.class)
 				public ResponseEntity<?> handleInvalidInputException(InvalidInputException e) {

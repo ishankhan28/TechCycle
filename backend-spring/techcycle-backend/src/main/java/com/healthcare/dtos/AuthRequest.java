@@ -1,4 +1,4 @@
-package com.healthcare.dtos;
+package com.techcycle.dtos;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

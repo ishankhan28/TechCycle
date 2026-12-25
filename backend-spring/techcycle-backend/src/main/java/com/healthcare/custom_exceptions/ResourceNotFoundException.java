@@ -1,4 +1,4 @@
-package com.healthcare.custom_exceptions;
+package com.techcycle.custom_exceptions;
 
 public class ResourceNotFoundException extends RuntimeException {
 	public ResourceNotFoundException(String message) {

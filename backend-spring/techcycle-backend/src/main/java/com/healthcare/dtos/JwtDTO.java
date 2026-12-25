@@ -1,4 +1,4 @@
-package com.healthcare.dtos;
+package com.techcycle.dtos;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

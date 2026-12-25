@@ -1,4 +1,4 @@
-package com.healthcare.custom_exceptions;
+package com.techcycle.custom_exceptions;
 
 public class ApiException extends RuntimeException {
 	public ApiException(String mesg) {

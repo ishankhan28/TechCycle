@@ -1,5 +1,9 @@
 package com.techcycle.entities;
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 938f0312637ec1e56f425294a3e3537402787e18
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;

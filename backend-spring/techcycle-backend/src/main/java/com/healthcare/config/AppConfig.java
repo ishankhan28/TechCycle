@@ -1,4 +1,4 @@
-package com.healthcare.config;
+package com.techcycle.config;
 
 import org.modelmapper.Conditions;
 import org.modelmapper.ModelMapper;
