@@ -30,7 +30,6 @@ INDEX VERSION 1.134+E:\PGCP-AC\Project\TechCycle\TechCycle\TechCycle\.metadata\.
 507350374.index
 3945373203.index
 4223243794.index
-966140358.index
 3321072025.index
 2467828569.index
 1593549147.index
