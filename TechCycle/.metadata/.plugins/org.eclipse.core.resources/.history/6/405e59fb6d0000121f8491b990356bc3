@@ -1,5 +1,0 @@
-package com.techcycle.entities;
-
-public enum Gender {
-	MALE, FEMALE
-}
