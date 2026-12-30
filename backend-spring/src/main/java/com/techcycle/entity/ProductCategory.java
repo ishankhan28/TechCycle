@@ -1,4 +1,4 @@
-package com.techcycle.entities;
+package com.techcycle.entity;
 
 public enum ProductCategory {
 	LAPTOP
